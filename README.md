@@ -52,9 +52,10 @@ What maybe is surprising is how much of a drop-off there is from the top two spo
 
 Despite the previous chart showing that Sokka speaks more than Aang overall, Sokka only takes the lead in episode 55, The Boiling Rock, Part 2. I also think it is interesting that not only does Zuko maintain his speaking lead over Toph for the entire series (which to be fair, Toph only debuts during the earlier part of Season 2), but you can clearly see where he (spoilers ahead), joins team Avatar.  
 
+**Specific Episode Highlights**
 
 Future Work:
-- I could create a manual mapping file for charcters that don't have an ethnicity according to the wiki. For example, despite being obvisouly Fire Nation, neither "Young Azula" nor "Young Zuko" are listed as such. From there, specific judgment calls would have to be made. I'd argue that Appa ic clearly an Air Nomad, but I'm not sure Momo would follow that definition. Do we assume the actress that plays Katara in Book 3's "The Ember Island Players" is Fire Nation? That being said, I don't think it changes the final data visualizations.
+- I could create a manual mapping file for characters that don't have an ethnicity according to the wiki. For example, despite being obvisouly Fire Nation, neither "Young Azula" nor "Young Zuko" are listed as such. From there, specific judgment calls would have to be made. I'd argue that Appa ic clearly an Air Nomad, but I'm not sure Momo would follow that definition. Do we assume the actress that plays Katara in Book 3's "The Ember Island Players" is Fire Nation? That being said, I don't think it changes the final data visualizations.
 
 Upskill Lessons: 
 * Proper folder design
