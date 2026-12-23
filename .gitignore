@@ -1,11 +1,7 @@
 data/raw/
 data/interim/
-<<<<<<< Updated upstream
-notebooks/
-=======
 notebooks/
 outputs/*
 !outputs/team_avatar_cumulative_word_count.html
-!top_10_characters_by_lines.html
-!top_10_characters_by_words.html
->>>>>>> Stashed changes
+!outputs/top_10_characters_by_lines.html
+!outputs/top_10_characters_by_words.html
