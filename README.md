@@ -28,7 +28,21 @@ Use of AI:
     * iterating on data visualizations
 
 Findings:
-- TBD
+
+Who Spoke the Most in Avatar: the Last Airbender?
+
+
+For fans of the series, it should come as no surprise that *describe Sokka* Sokka took the top spot:
+
+> They call me Sokka \
+> That is in the in the Water Tribe \
+> I am not an oaf 
+
+(*an original Sokka haiku from [The Tales of Ba Sing Se](https://avatar.fandom.com/wiki/Transcript:The_Tales_of_Ba_Sing_Se#The_Tale_of_Sokka)*)
+
+What maybe is surprising is how much of a drop off there is from the top two spots in Sokka and Aang, to Katara (in although in Katara's defense, her brother talks a lot). 
+
+
 
 Future Work:
 - I could create a manual mapping file for charcters that don't have an ethnicity according to the wiki. For example, despite being obvisouly Fire Nation, neither "Young Azula" nor "Young Zuko" are listed as such. From there, specific judgment calls would have to be made. I'd argue that Appa ic clearly an Air Nomad, but I'm not sure Momo would follow that definition. Do we assume the actress that plays Katara in Book 3's "The Ember Island Players" is Fire Nation? That being said, I don't think it changes the final data visualizations.
