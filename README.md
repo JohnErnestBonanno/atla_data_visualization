@@ -14,7 +14,6 @@ More specifically, this project was broken up into different two different parts
     * Adding each character's ethnicity (i.e Water Tribe) based on the Wiki
     * Adjusting ethnicity mapping as needed (for example, I needed to map "young Zuko" as Fire Nation)
 2. **Pulling Insights from the Visualizations** 
-Creatively visualize the final output
 
 Tech Used:
 - BeautifulSoup
@@ -22,12 +21,11 @@ Tech Used:
 - PATH
 
 Use of AI:
-* Claude assisted in the creation of the pulling/enriching python files. In particular, AI was helpful with:
-    * setting up proper request structure with the Avatar Wiki
+* I used Claude to assist in the creation of the pulling/enrichment python files. In particular, AI helped streamline the following:
+    * setting up proper request structure for the Avatar Wiki
     * cleaning text via Regular Expressions and removing stage instructions
     * scaling a single episode to the entire series
     * iterating on data visualizations
-
 
 Findings:
 - TBD
@@ -35,7 +33,7 @@ Findings:
 Future Work:
 - I could create a manual mapping file for charcters that don't have an ethnicity according to the wiki. For example, despite being obvisouly Fire Nation, neither "Young Azula" nor "Young Zuko" are listed as such. From there, specific judgment calls would have to be made. I'd argue that Appa ic clearly an Air Nomad, but I'm not sure Momo would follow that definition. Do we assume the actress that plays Katara in Book 3's "The Ember Island Players" is Fire Nation? That being said, I don't think it changes the final data visualizations.
 
-Upskill Lessons
+Upskill Lessons: 
 * Proper folder design
     * I focused on using an src structure with extract, transform, and viz to improve reproducability. 
     * Creating a seperate folder for exploratory notebooks kept my work much cleaner.
