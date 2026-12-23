@@ -29,8 +29,9 @@ Use of AI:
 
 Findings:
 
-Who Spoke the Most in Avatar: the Last Airbender?
+**Who Spoke the Most in Avatar: the Last Airbender?**
 
+<iframe src="team_avatar_cumulative_word_count.html" width="100%" height="600" frameborder="0"></iframe>
 
 For fans of the series, it should come as no surprise that *describe Sokka* Sokka took the top spot:
 
@@ -40,8 +41,9 @@ For fans of the series, it should come as no surprise that *describe Sokka* Sokk
 
 (*an original Sokka haiku from [The Tales of Ba Sing Se](https://avatar.fandom.com/wiki/Transcript:The_Tales_of_Ba_Sing_Se#The_Tale_of_Sokka)*)
 
-What maybe is surprising is how much of a drop off there is from the top two spots in Sokka and Aang, to Katara (in although in Katara's defense, her brother talks a lot). 
-
+What maybe is surprising is how much of a drop-off there is from the top two spots in Sokka and Aang, to Katara (in although in Katara's defense, her brother talks a lot). Other surprises include:
+* similar word counts between Toph and Iroh.
+* the inclusion of both Zhao and Jet on the top ten list, especially given they are not in the entire series (Zhao is only in Book 1 while Jet is Book 1 and 2)
 
 
 Future Work:
