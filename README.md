@@ -30,7 +30,7 @@ Findings:
 
 **Who Spoke the Most in Avatar: the Last Airbender?**
 
-<iframe src="outputs/team_avatar_cumulative_word_count.html"
+<iframe src="outputs/top_10_characters_by_words.html"
         width="100%" height="600" style="border:none;"></iframe>
 
 For fans of the series, it should come as no surprise that *describe Sokka* Sokka took the top spot:
@@ -45,6 +45,7 @@ What maybe is surprising is how much of a drop-off there is from the top two spo
 * similar word counts between Toph and Iroh.
 * the inclusion of both Zhao and Jet on the top ten list, especially given they are not in the entire series (Zhao is only in Book 1 while Jet is Book 1 and 2)
 
+**At What Rate Did 
 
 Future Work:
 - I could create a manual mapping file for charcters that don't have an ethnicity according to the wiki. For example, despite being obvisouly Fire Nation, neither "Young Azula" nor "Young Zuko" are listed as such. From there, specific judgment calls would have to be made. I'd argue that Appa ic clearly an Air Nomad, but I'm not sure Momo would follow that definition. Do we assume the actress that plays Katara in Book 3's "The Ember Island Players" is Fire Nation? That being said, I don't think it changes the final data visualizations.
