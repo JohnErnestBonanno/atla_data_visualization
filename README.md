@@ -18,7 +18,6 @@ More specifically, this project was broken up into different two different parts
 Tech Used:
 - BeautifulSoup
 - Requests
-- PATH
 
 Use of AI:
 * I used Claude to assist in the creation of the pulling/enrichment python files. In particular, AI helped streamline the following:
