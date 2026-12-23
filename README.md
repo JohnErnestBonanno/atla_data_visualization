@@ -31,7 +31,8 @@ Findings:
 
 **Who Spoke the Most in Avatar: the Last Airbender?**
 
-<iframe src="team_avatar_cumulative_word_count.html" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="outputs/team_avatar_cumulative_word_count.html"
+        width="100%" height="600" style="border:none;"></iframe>
 
 For fans of the series, it should come as no surprise that *describe Sokka* Sokka took the top spot:
 
