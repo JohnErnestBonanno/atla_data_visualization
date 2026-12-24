@@ -50,6 +50,15 @@ What maybe is surprising is how much of a drop-off there is from the top two spo
 <iframe src="outputs/team_avatar_cumulative_word_count.html"
         width="100%" height="600" style="border:none;"></iframe>
 
+Power of data viz.. is allows you to understand and identify patterns that might be otherwsie hard to see. Below is an example of a visualization that I orignally designed to "look cool" 
+
+
+of an attractive viz, that actually tells a story. 
+
+<iframe src="outputs/line_segment/s1_ep01_the_boy_in_the_iceberg.html"
+        width="100%" height="600" style="border:none;"></iframe>
+
+
 Despite the previous chart showing that Sokka speaks more than Aang overall, Sokka only takes the lead in episode 55, The Boiling Rock, Part 2. I also think it is interesting that not only does Zuko maintain his speaking lead over Toph for the entire series (which to be fair, Toph only debuts during the earlier part of Season 2), but you can clearly see where he (spoilers ahead), joins team Avatar.  
 
 **Specific Episode Highlights**
